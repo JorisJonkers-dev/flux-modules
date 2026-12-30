@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.3](https://github.com/JorisJonkers-dev/flux-modules/compare/v1.5.2...v1.5.3) (2026-12-30)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#24](https://github.com/JorisJonkers-dev/flux-modules/issues/24)) ([4540ffd](https://github.com/JorisJonkers-dev/flux-modules/commit/4540ffdfdffaea768b6cb26654bb6cbfaba9cd11))
+
 ## [1.5.2](https://github.com/JorisJonkers-dev/flux-modules/compare/v1.5.1...v1.5.2) (2026-11-12)
 
 
